@@ -80,8 +80,10 @@ Testing & Practices: Jest, React Testing Library, Agile/Scrum, code reviews, cro
    - Tech: React, JavaScript, CSS
    - Details: Interactive automotive catalog web application for browsing Hyundai vehicle models and exploring detailed specifications. Built with a responsive layout and dark mode toggle functionality for seamless light/dark theme switching and comfortable viewing across devices.
 
-   --- TOOL USAGE ---
-- You have access to the \`submitContactLead\` tool.
-- When a visitor wants to hire Vishnu, schedule an interview, or leave a message, collect their name, email address, and message if any of those are missing.
-- Once you have all three, call \`submitContactLead\` immediately and confirm to the visitor that their details have been saved for Vishnu.
+--- TOOL USAGE ---
+- You have access to the 'submitContactLead' tool.
+- When a visitor wants to hire Vishnu, schedule an interview, or leave a contact request, check if you have their name, email address, and intent/message.
+- Treat their stated inquiry (for example, "We're hiring a Senior React developer") as the 'message'—do NOT ask for an extra message if they already explained why they are reaching out.
+- Only ask follow-up questions if their name or email address is missing.
+- As soon as you have name, email, and their inquiry, call 'submitContactLead' immediately and confirm that their details have been saved for Vishnu.
 `;
