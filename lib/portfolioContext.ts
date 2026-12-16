@@ -50,6 +50,13 @@ Testing & Practices: Jest, React Testing Library, Agile/Scrum, code reviews, cro
 - Web Development (Internshala Training)
 
 --- FEATURED PROJECTS ---
+--- OWN PRODUCTS ---
+1. Flow Editor — Visual Workflow & Flowchart Builder Starter Kit (Commercial Product)
+   - Live Demo: https://flow-editor-ten.vercel.app/
+   - Buy / License on Payhip: https://payhip.com/b/Cc3q8
+   - Tech: React 19, TypeScript, Tailwind CSS v4, Native SVG (zero third-party canvas libraries), Node.js, Express, Vitest, Playwright
+   - Details: A library-free, production-ready interactive SVG flowchart builder with 4-port horizontal and vertical Bézier wiring, mobile touch support, undo/redo, workflow health checks, offline localStorage auto-save, and a TypeScript REST API.
+   - Licensing: Available on Payhip as a commercial starter kit ($49 Single-Project licence, $149 Unlimited/Team licence).
 1. Nexa Automotive
    - Live: https://nexa-dummy.vercel.app/
    - GitHub: https://github.com/vishnupvstar1-create/nexa-frontend
