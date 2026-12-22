@@ -49,7 +49,7 @@ Testing & Practices: Jest, React Testing Library, Agile/Scrum, code reviews, cro
 - UI/UX Design (Internshala Training)
 - Web Development (Internshala Training)
 
---- FEATURED PROJECTS ---
+
 --- OWN PRODUCTS ---
 1. Flow Editor — Visual Workflow & Flowchart Builder Starter Kit (Commercial Product)
    - Live Demo: https://flow-editor-ten.vercel.app/
@@ -58,6 +58,13 @@ Testing & Practices: Jest, React Testing Library, Agile/Scrum, code reviews, cro
    - Details: A library-free, production-ready interactive SVG flowchart builder with 4-port horizontal and vertical Bézier wiring, mobile touch support, undo/redo, workflow health checks, offline localStorage auto-save, and a TypeScript REST API.
    - Licensing: Available on Payhip as a commercial starter kit ($49 Single-Project licence, $149 Unlimited/Team licence).
    - Docs & License (GitHub): https://github.com/vishnupvstar1-create/flow-editor-preview
+
+2. Interactive Story Zine (Free Demo)
+   - Live: https://story-zine.vercel.app/
+   - GitHub: https://github.com/vishnupvstar1-create/story-zine
+   - Tech: Next.js, TypeScript, Tailwind CSS, Node.js, Express, MongoDB Atlas
+   - Details: Full-stack interactive comic story zine generator hosted across Vercel (frontend) and Render (backend API). Supports branching panel batch generation (with choice buttons locked until generation completes), PDF printing, per-user isolated library storage in MongoDB via owner ID headers, and regional Indian language support (Malayalam, Tamil, Kannada, and Hindi).
+--- FEATURED PROJECTS ---
 1. Nexa Automotive
    - Live: https://nexa-dummy.vercel.app/
    - GitHub: https://github.com/vishnupvstar1-create/nexa-frontend
