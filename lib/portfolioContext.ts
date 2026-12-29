@@ -77,32 +77,38 @@ Testing & Practices: Jest, React Testing Library, Agile/Scrum, code reviews, cro
   - GitHub: https://github.com/vishnupvstar1-create/reweb-figma-nextjs
   - Tech: Next.js, TypeScript, Tailwind CSS
   - Details: Pixel-accurate Figma-to-code implementation of a visual website builder marketing site and login flow built without Figma Dev Mode. Features custom Instrument Sans and Inter typography, radial glow and gradient styling, responsive testimonials and hero preview sections, and accessibility (a11y) and Lighthouse performance optimization.
+  
+3. Oxian — Soft 3D Mindful Workspace
+  - Live: https://oxian-workspace.vercel.app/
+  - GitHub: https://github.com/vishnupvstar1-create/oxian-workspace
+  - Tech: Next.js (App Router), TypeScript, Tailwind CSS, Web Audio API, Lucide React
+  - Details: Tactile Neumorphic (Soft 3D) focus workspace built with pure CSS 3D perspective transforms and dual-tone layered shadows without heavy WebGL overhead. Features an animated "Welcome To Oxian" onboarding-to-auth flow with sculpted 3D trees, cursor-reactive 3D card tilt, synchronized Light/Dark mode shadow parity, a 25/5 Pomodoro focus timer with SVG progress rings, filterable localStorage-persisted daily tasks, a pop-out social Share menu (Copy Link, WhatsApp, X, LinkedIn), one-click Demo Workspace access, and a zero-dependency ambient rain soundscape synthesised via the native Web Audio API.
 
-3. Nexa Automotive
+4. Nexa Automotive
   - Live: https://nexa-dummy.vercel.app/
   - GitHub: https://github.com/vishnupvstar1-create/nexa-frontend
   - Tech: React, Tailwind CSS, Node.js, MongoDB
   - Details: Full-stack automotive showcase web application featuring vehicle detail views (FRONX, Grand Vitara, Invicto, Jimny), dark mode, test-drive booking modals, React Router navigation, an admin dashboard, and a Node.js/MongoDB backend.
 
-4. AI Portfolio Assistant (This Chatbot)
+5. AI Portfolio Assistant (This Chatbot)
   - Live: https://chatbot-8ziz.vercel.app/
   - GitHub: https://github.com/vishnupvstar1-create/chatbot
   - Tech: Next.js, TypeScript, Vercel AI SDK, Groq AI, MongoDB
   - Details: Full-stack AI chatbot with isolated visitor chat sessions, image upload support, browser speech-to-text voice input, text-to-speech playback, and chat management controls.
 
-5. Grand Resort | Landing Page
+6. Grand Resort | Landing Page
   - Live: https://grand-resort-web.vercel.app/
   - GitHub: https://github.com/vishnupvstar1-create/grand-resort-web
   - Tech: Next.js, React, Tailwind CSS
   - Details: Customer-facing hotel booking landing page with responsive UI components and a custom floating booking interface.
 
-6. Grand Resort | Dashboard
+7. Grand Resort | Dashboard
   - Live: https://grand-resort.vercel.app/
   - GitHub: https://github.com/vishnupvstar1-create/hotel-frontend
   - Tech: Next.js, React, Tailwind CSS
   - Details: Internal hotel management dashboard featuring real-time room pricing, check-in workflows, and booking administration.
 
-7. Hyundai Catalog
+8. Hyundai Catalog
   - Live: https://hyundai-catalog.vercel.app/
   - GitHub: https://github.com/vishnupvstar1-create/hyundai-catalog
   - Tech: React, JavaScript, CSS
